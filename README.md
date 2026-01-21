@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 微信小程序示例
 微信小程序示例源码，欢迎扫描以下小程序码体验。
 
@@ -35,3 +36,7 @@ npm run lint
 ## 截图
 
 <img width="375" src="https://res.wx.qq.com/op_res/0_vsSii5DaG-1hoXcqmBCT_tPShgSPKi3_FBVuVj1tu1ZdZD8lwYNrSQm3mdswI2">
+=======
+# Gym-Management
+A WeChat Mini Program for Health Rehabilitation and Gym Management
+>>>>>>> 8c1ed6dda06307555e9d545210165b17459961c6
